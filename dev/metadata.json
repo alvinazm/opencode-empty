@@ -1,0 +1,8 @@
+
+{
+  "name": "MP3 Audio Transcription Tool",
+  "description": "A professional tool for transcribing MP3 audio to text using high-performance AI models, featuring real-time progress, text editing, and one-click copying.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

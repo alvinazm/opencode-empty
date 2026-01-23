@@ -1,0 +1,7 @@
+{
+  "commands": {
+    "prd": "skill({ name: \"product-manager\" })",
+    "ui": "skill({ name: \"ui-prompt-designer\" })",
+    "dev": "skill({ name: \"fullstack-developer\" })"
+  }
+}

@@ -1,7 +1,7 @@
 
 import React, { useState, useCallback, useRef } from 'react';
 import { TranscriptionStatus, FileInfo } from './types';
-import { transcribeAudio } from './geminiService';
+import { transcribeAudio } from './transcriptionService';
 
 const App: React.FC = () => {
   const [status, setStatus] = useState<TranscriptionStatus>(TranscriptionStatus.IDLE);
